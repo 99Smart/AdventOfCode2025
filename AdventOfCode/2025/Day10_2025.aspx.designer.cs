@@ -11,7 +11,7 @@ namespace AdventOfCode
 {
 
 
-    public partial class Day11_2025
+    public partial class Day10_2025
     {
 
         /// <summary>
@@ -33,13 +33,13 @@ namespace AdventOfCode
         protected global::System.Web.UI.HtmlControls.HtmlInputFile fileInput;
 
         /// <summary>
-        /// cbDoSomething control.
+        /// cbMinPresses control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.CheckBox cbDoSomething;
+        protected global::System.Web.UI.WebControls.CheckBox cbMinPresses;
 
         /// <summary>
         /// btnCalculate control.

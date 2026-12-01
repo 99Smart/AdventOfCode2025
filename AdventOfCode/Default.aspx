@@ -10,18 +10,35 @@
         <div class="row">
             2025
             <ol>
-                <li><a href="Day1_2025.aspx">Vault</a></li>
-                <li><a href="Day2_2025.aspx">Product ID's</a></li>
-                <li><a href="Day3_2025.aspx">Batteries</a></li>
-                <li><a href="Day4_2025.aspx">Rolls</a></li>
-                <li><a href="Day5_2025.aspx">Fresh ID's</a></li>
-                <li><a href="Day6_2025.aspx">Trash Compactor</a></li>
-                <li><a href="Day7_2025.aspx">Teleporters</a></li>
-                <li><a href="Day8_2025.aspx">Day #8</a></li>
-                <li><a href="Day9_2025.aspx">Day #9</a></li>
-                <li><a href="Day10_2025.aspx">Day #10</a></li>
-                <li><a href="Day11_2025.aspx">Day #11</a></li>
-                <li><a href="Day12_2025.aspx">Day #12</a></li>
+                <li><a href="2025/Day1_2025.aspx">Vault</a></li>
+                <li><a href="2025/Day2_2025.aspx">Product ID's</a></li>
+                <li><a href="2025/Day3_2025.aspx">Batteries</a></li>
+                <li><a href="2025/Day4_2025.aspx">Rolls</a></li>
+                <li><a href="2025/Day5_2025.aspx">Fresh ID's</a></li>
+                <li><a href="2025/Day6_2025.aspx">Trash Compactor</a></li>
+                <li><a href="2025/Day7_2025.aspx">Teleporters</a></li>
+                <li><a href="2025/Day8_2025.aspx">Circuits</a></li>
+                <li><a href="2025/Day9_2025.aspx">Movie Theater</a></li>
+                <li><a href="2025/Day10_2025.aspx">Factory</a></li>
+                <li><a href="2025/Day11_2025.aspx">Reactor</a></li>
+                <li><a href="2025/Day12_2025.aspx">Christmas Tree Farm</a></li>
+            </ol>
+
+            
+            2026
+            <ol>
+                <li><a href="2026/Day1_2026.aspx">Day #1</a></li>
+                <li><a href="2026/Day2_2026.aspx"></a></li>
+                <li><a href="2026/Day3_2026.aspx"></a></li>
+                <li><a href="2026/Day4_2026.aspx"></a></li>
+                <li><a href="2026/Day5_2026.aspx"></a></li>
+                <li><a href="2026/Day6_2026.aspx"></a></li>
+                <li><a href="2026/Day7_2026.aspx"></a></li>
+                <li><a href="2026/Day8_2026.aspx"></a></li>
+                <li><a href="2026/Day9_2026.aspx"></a></li>
+                <li><a href="2026/Day10_2026.aspx"></a></li>
+                <li><a href="2026/Day11_2026.aspx"></a></li>
+                <li><a href="2026/Day12_2026.aspx"></a></li>
             </ol>
         </div>
     </main>

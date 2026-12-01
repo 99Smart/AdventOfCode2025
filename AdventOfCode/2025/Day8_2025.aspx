@@ -19,6 +19,7 @@
             Number of Connections: <asp:TextBox ID="txtConnections" runat="server">1000</asp:TextBox><br /><br />
 
             <asp:Button Text="Calculate" id="btnCalculate" runat="server" OnClick ="btnUploadClick" />
+            <asp:Button Text="Calculate Full Circuit" id="btnCalculateFullCircuit" runat="server" OnClick ="btnUploadFullClick" />
 
             <asp:Label runat="server" ID="lblResult" Text="" ForeColor="Green"></asp:Label>
         </div>

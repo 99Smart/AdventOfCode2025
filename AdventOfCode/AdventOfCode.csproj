@@ -102,6 +102,7 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="2026\Day1_2026.aspx" />
     <Content Include="About.aspx" />
     <Content Include="Contact.aspx" />
     <Content Include="Content\bootstrap-grid.css" />
@@ -121,18 +122,18 @@
     <Content Include="Content\bootstrap.rtl.css" />
     <Content Include="Content\bootstrap.rtl.min.css" />
     <Content Include="Content\Site.css" />
-    <Content Include="Day1_2025.aspx" />
-    <Content Include="Day2_2025.aspx" />
-    <Content Include="Day3_2025.aspx" />
-    <Content Include="Day12_2025.aspx" />
-    <Content Include="Day11_2025.aspx" />
-    <Content Include="Day10_2025.aspx" />
-    <Content Include="Day9_2025.aspx" />
-    <Content Include="Day8_2025.aspx" />
-    <Content Include="Day7_2025.aspx" />
-    <Content Include="Day6_2025.aspx" />
-    <Content Include="Day5_2025.aspx" />
-    <Content Include="Day4_2025.aspx" />
+    <Content Include="2025\Day1_2025.aspx" />
+    <Content Include="2025\Day2_2025.aspx" />
+    <Content Include="2025\Day3_2025.aspx" />
+    <Content Include="2025\Day12_2025.aspx" />
+    <Content Include="2025\Day11_2025.aspx" />
+    <Content Include="2025\Day10_2025.aspx" />
+    <Content Include="2025\Day9_2025.aspx" />
+    <Content Include="2025\Day8_2025.aspx" />
+    <Content Include="2025\Day7_2025.aspx" />
+    <Content Include="2025\Day6_2025.aspx" />
+    <Content Include="2025\Day5_2025.aspx" />
+    <Content Include="2025\Day4_2025.aspx" />
     <Content Include="Default.aspx" />
     <Content Include="favicon.ico" />
     <Content Include="Global.asax" />
@@ -198,6 +199,13 @@
     <Content Include="Site.Mobile.Master" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="2026\Day1_2026.aspx.cs">
+      <DependentUpon>Day1_2026.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="2026\Day1_2026.aspx.designer.cs">
+      <DependentUpon>Day1_2026.aspx</DependentUpon>
+    </Compile>
     <Compile Include="App_Start\BundleConfig.cs" />
     <Compile Include="About.aspx.cs">
       <DependentUpon>About.aspx</DependentUpon>
@@ -207,60 +215,60 @@
       <DependentUpon>About.aspx</DependentUpon>
     </Compile>
     <Compile Include="App_Start\RouteConfig.cs" />
-    <Compile Include="Day12_2025.aspx.cs">
+    <Compile Include="2025\Day12_2025.aspx.cs">
       <DependentUpon>Day12_2025.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Day12_2025.aspx.designer.cs">
+    <Compile Include="2025\Day12_2025.aspx.designer.cs">
       <DependentUpon>Day12_2025.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Day11_2025.aspx.cs">
+    <Compile Include="2025\Day11_2025.aspx.cs">
       <DependentUpon>Day11_2025.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Day11_2025.aspx.designer.cs">
+    <Compile Include="2025\Day11_2025.aspx.designer.cs">
       <DependentUpon>Day11_2025.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Day10_2025.aspx.cs">
+    <Compile Include="2025\Day10_2025.aspx.cs">
       <DependentUpon>Day10_2025.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Day10_2025.aspx.designer.cs">
+    <Compile Include="2025\Day10_2025.aspx.designer.cs">
       <DependentUpon>Day10_2025.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Day9_2025.aspx.cs">
+    <Compile Include="2025\Day9_2025.aspx.cs">
       <DependentUpon>Day9_2025.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Day9_2025.aspx.designer.cs">
+    <Compile Include="2025\Day9_2025.aspx.designer.cs">
       <DependentUpon>Day9_2025.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Day8_2025.aspx.cs">
+    <Compile Include="2025\Day8_2025.aspx.cs">
       <DependentUpon>Day8_2025.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Day8_2025.aspx.designer.cs">
+    <Compile Include="2025\Day8_2025.aspx.designer.cs">
       <DependentUpon>Day8_2025.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Day7_2025.aspx.cs">
+    <Compile Include="2025\Day7_2025.aspx.cs">
       <DependentUpon>Day7_2025.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Day7_2025.aspx.designer.cs">
+    <Compile Include="2025\Day7_2025.aspx.designer.cs">
       <DependentUpon>Day7_2025.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Day6_2025.aspx.cs">
+    <Compile Include="2025\Day6_2025.aspx.cs">
       <DependentUpon>Day6_2025.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Day6_2025.aspx.designer.cs">
+    <Compile Include="2025\Day6_2025.aspx.designer.cs">
       <DependentUpon>Day6_2025.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Day5_2025.aspx.cs">
+    <Compile Include="2025\Day5_2025.aspx.cs">
       <DependentUpon>Day5_2025.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Day5_2025.aspx.designer.cs">
+    <Compile Include="2025\Day5_2025.aspx.designer.cs">
       <DependentUpon>Day5_2025.aspx</DependentUpon>
     </Compile>
     <Compile Include="Utilities.cs" />
@@ -271,32 +279,32 @@
     <Compile Include="Contact.aspx.designer.cs">
       <DependentUpon>Contact.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Day1_2025.aspx.cs">
+    <Compile Include="2025\Day1_2025.aspx.cs">
       <DependentUpon>Day1_2025.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Day1_2025.aspx.designer.cs">
+    <Compile Include="2025\Day1_2025.aspx.designer.cs">
       <DependentUpon>Day1_2025.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Day2_2025.aspx.cs">
+    <Compile Include="2025\Day2_2025.aspx.cs">
       <DependentUpon>Day2_2025.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Day2_2025.aspx.designer.cs">
+    <Compile Include="2025\Day2_2025.aspx.designer.cs">
       <DependentUpon>Day2_2025.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Day3_2025.aspx.cs">
+    <Compile Include="2025\Day3_2025.aspx.cs">
       <DependentUpon>Day3_2025.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Day3_2025.aspx.designer.cs">
+    <Compile Include="2025\Day3_2025.aspx.designer.cs">
       <DependentUpon>Day3_2025.aspx</DependentUpon>
     </Compile>
-    <Compile Include="Day4_2025.aspx.cs">
+    <Compile Include="2025\Day4_2025.aspx.cs">
       <DependentUpon>Day4_2025.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
     </Compile>
-    <Compile Include="Day4_2025.aspx.designer.cs">
+    <Compile Include="2025\Day4_2025.aspx.designer.cs">
       <DependentUpon>Day4_2025.aspx</DependentUpon>
     </Compile>
     <Compile Include="Default.aspx.cs">

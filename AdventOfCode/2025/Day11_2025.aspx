@@ -1,4 +1,4 @@
-﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Day10_2025.aspx.cs" Inherits="AdventOfCode.Day10_2025" %>
+﻿<%@ Page Language="C#" AutoEventWireup="true" CodeBehind="Day11_2025.aspx.cs" Inherits="AdventOfCode.Day11_2025" %>
 
 <!DOCTYPE html>
 
@@ -9,12 +9,12 @@
 <body>
     <form id="form1" runat="server">
         <div>            
-            <h1>Day #10</h1>
+            <h1>Reactor</h1>
             Please upload a file:<br /><br />
             <input type="file" id="fileInput" name="fileInput" runat="server"><br /><br />
 
-            <asp:Label Text="" runat="server"></asp:Label>
-            <asp:CheckBox runat="server" ID="cbDoSomething" Checked="false" /><br /><br />
+            <asp:Label Text="Check from 'you'." runat="server"></asp:Label>
+            <asp:CheckBox runat="server" ID="cbCheckYou" Checked="false" /><br /><br />
 
             <asp:Button Text="Calculate" id="btnCalculate" runat="server" OnClick ="btnUploadClick" />
 
