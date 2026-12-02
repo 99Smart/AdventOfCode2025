@@ -33,13 +33,13 @@ namespace AdventOfCode
         protected global::System.Web.UI.HtmlControls.HtmlInputFile fileInput;
 
         /// <summary>
-        /// txtStart control.
+        /// cbLeastCommon control.
         /// </summary>
         /// <remarks>
         /// Auto-generated field.
         /// To modify move field declaration from designer file to code-behind file.
         /// </remarks>
-        protected global::System.Web.UI.WebControls.TextBox txtStart;
+        protected global::System.Web.UI.WebControls.CheckBox cbLeastCommon;
 
         /// <summary>
         /// btnCalculate control.

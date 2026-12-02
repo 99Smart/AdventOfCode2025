@@ -27,8 +27,8 @@
             
             2026
             <ol>
-                <li><a href="2026/Day1_2026.aspx">Day #1</a></li>
-                <li><a href="2026/Day2_2026.aspx"></a></li>
+                <li><a href="2026/Day1_2026.aspx">Dusty Shed</a></li>
+                <li><a href="2026/Day2_2026.aspx">Robot Watering</a></li>
                 <li><a href="2026/Day3_2026.aspx"></a></li>
                 <li><a href="2026/Day4_2026.aspx"></a></li>
                 <li><a href="2026/Day5_2026.aspx"></a></li>

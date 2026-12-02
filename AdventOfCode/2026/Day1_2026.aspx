@@ -9,11 +9,11 @@
 <body>
     <form id="form1" runat="server">
         <div>
-            <h1>Day #1</h1>
+            <h1>Dusty Shed</h1>
             Please upload a file:<br /><br />
             <input type="file" id="fileInput" name="fileInput" runat="server"><br /><br />
 
-            Vault Starting Position: <asp:TextBox ID="txtStart" runat="server">50</asp:TextBox><br /><br />
+            <asp:CheckBox ID="cbLeastCommon" runat="server" Text="Sort By Least Common" Checked="false" /><br /><br />
 
             <asp:Button Text="Calculate" id="btnCalculate" runat="server" OnClick ="btnUploadClick" />
 

@@ -102,6 +102,7 @@
     </Reference>
   </ItemGroup>
   <ItemGroup>
+    <Content Include="2026\Day2_2026.aspx" />
     <Content Include="2026\Day1_2026.aspx" />
     <Content Include="About.aspx" />
     <Content Include="Contact.aspx" />
@@ -199,6 +200,13 @@
     <Content Include="Site.Mobile.Master" />
   </ItemGroup>
   <ItemGroup>
+    <Compile Include="2026\Day2_2026.aspx.cs">
+      <DependentUpon>Day2_2026.aspx</DependentUpon>
+      <SubType>ASPXCodeBehind</SubType>
+    </Compile>
+    <Compile Include="2026\Day2_2026.aspx.designer.cs">
+      <DependentUpon>Day2_2026.aspx</DependentUpon>
+    </Compile>
     <Compile Include="2026\Day1_2026.aspx.cs">
       <DependentUpon>Day1_2026.aspx</DependentUpon>
       <SubType>ASPXCodeBehind</SubType>
